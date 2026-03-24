@@ -1,15 +1,43 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>KitPVPClub Discord Invite</title>
+  <meta charset="UTF-8">
+  <title>KitPVPClub Server invites</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    button {
+      padding: 15px 25px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background-color: #4CAF50;
+      color: white;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
 </head>
 <body>
-    <script>
-        window.onload = function() {
-            // Replace with your desired URL
-            window.open("​https://discord.gg/5QmvBchg45");
-        };
-    </script>
-    <p>A new tab should open automatically. If it didn't, please check your browser's popup blocker.</p>
+
+  <h1>Go to a Website</h1>
+
+  <button onclick="goToSite('https://discord.gg/5QmvBchg45')">Discord Server</button>
+  <button onclick="goToSite('https://example2.com')">Discord Server Espaniol</button>
+  <button onclick="goToSite('https://example3.com')">A School Group Chat Stoat/Revolt Server</button>
+
+  <script>
+    function goToSite(url) {
+      window.location.href = url;
+    }
+  </script>
+
 </body>
 </html>
